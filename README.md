@@ -157,10 +157,13 @@ The notebook includes the following visual analyses:
 
 1. Clone or download this repository.
 2. Open `Trader_Behavior_Market_Sentiment_Analysis.ipynb` in Google Colab or Jupyter Notebook.
-3. Upload the required historical trader dataset and Fear & Greed dataset.
-4. Ensure the input filenames match the filenames referenced in the notebook.
-5. Run all notebook cells sequentially from top to bottom.
+3. Download the historical trader dataset from the source provided with the assignment and rename it to `historical_data.csv`.
+4. Use the included `fear_greed_index.csv` file as the sentiment dataset.
+5. Upload `historical_data.csv` and `fear_greed_index.csv` to the Colab runtime.
+6. Ensure both files are available in the notebook working directory.
+7. Run all notebook cells sequentially from top to bottom.
 
+**Note:** The historical trader dataset is not stored in this repository because the source CSV exceeds GitHub's browser upload size limit. The analysis notebook uses the original assignment dataset without modification.
 ## Repository Contents
 
 - `Trader_Behavior_Market_Sentiment_Analysis.ipynb` - Complete data preparation, analysis, segmentation, visualizations, insights, and strategy recommendations
